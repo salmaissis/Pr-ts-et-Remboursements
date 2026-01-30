@@ -13,7 +13,7 @@ Permet de gérer les clients de l'application en offrant les fonctionnalités su
 - **Ajouter un client** : Créer un nouveau client avec nom, catégorie et ville
 - **Modifier un client** : Mettre à jour les informations d'un client existant
 - **Supprimer un client** : Retirer un client de la base de données (supprime également ses prêts et remboursements associés)
-- **Rechercher un client** : Filtrer les clients par nom, catégorie ou ville
+- **Rechercher un client** : Filtrer les clients par catégorie
 - **Visualiser la liste** : Afficher tous les clients dans un tableau
 
 ### 2. Gestion des Prêts
@@ -25,7 +25,7 @@ Permet de créer et gérer les prêts accordés aux clients :
   - La date de début du prêt
 - **Modifier un prêt** : Mettre à jour les informations d'un prêt existant
 - **Supprimer un prêt** : Retirer un prêt de la base de données (supprime également les remboursements associés)
-- **Filtrer les prêts** : Rechercher des prêts par client ou par critères spécifiques
+- **Filtrer les prêts** : Rechercher des prêts non remboursés
 - **Visualiser les détails** : Afficher tous les prêts avec leurs informations complètes
 
 ### 3. Gestion des Remboursements
