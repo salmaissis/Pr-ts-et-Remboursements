@@ -236,6 +236,62 @@ prets-remboursements/
 └── README.md
 ```
 
+## Installation et Configuration
+
+### Prérequis
+- Java JDK 21 ou supérieur
+- MySQL Server 8.0 ou supérieur
+- Maven 3.6 ou supérieur
+- NetBeans IDE (recommandé) ou tout autre IDE Java
+
+### Étapes d'installation
+
+1. **Cloner le projet**
+   ```bash
+   git clone <url-du-repository>
+   cd prets-remboursements
+   ```
+
+2. **Configurer la base de données**
+   - Créer une base de données MySQL nommée `prets_remboursements`
+   ```sql
+   CREATE DATABASE prets_remboursements;
+   ```
+   - Mettre à jour les informations de connexion dans `DBConnection.java` :
+     - URL de la base de données
+     - Nom d'utilisateur
+     - Mot de passe
+
+3. **Compiler le projet avec Maven**
+   ```bash
+   mvn clean install
+   ```
+
+4. **Exécuter l'application**
+   - Via Maven :
+   ```bash
+   mvn exec:java
+   ```
+   - Via NetBeans : Clic droit sur le projet → Run
+   - Via ligne de commande :
+   ```bash
+   java -jar target/prets-remboursements-1.0-SNAPSHOT.jar
+   ```
+
+5. **Initialisation automatique**
+   - Au premier lancement, les tables seront créées automatiquement
+   - Vous pouvez commencer à utiliser l'application immédiatement
+
+## Guide d'utilisation
+
+1. **Lancer l'application** : Exécuter la classe `Main.java`
+2. **Gérer les clients** : Onglet "Clients" pour ajouter, modifier ou supprimer des clients
+3. **Créer des prêts** : Onglet "Prêts" pour enregistrer de nouveaux prêts
+4. **Enregistrer des remboursements** : Onglet "Remboursements" pour suivre les paiements
+5. **Consulter les statistiques** : Onglet "Statistiques" pour visualiser les graphiques et analyses
+6. **Synchronisation automatique** : Toute modification est immédiatement visible dans tous les onglets sans rafraîchissement
+
+
 ## Vidéo de démo
 
 
